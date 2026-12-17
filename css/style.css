@@ -9,8 +9,8 @@ html {
 }
 
 body {
-    background-color: #000;
-    color: #fff;
+    background-color: black;
+    color: white;
     font-family: 'Chiron Hei HK', 'Malgun Gothic', sans-serif;
 }
 
@@ -78,8 +78,8 @@ a {
     min-height: 100vh;
     min-height: 100dvh;
 
-    background-color: #000;
-    color: #fff;
+    background-color: black;
+    color: white;
 
     display: flex;
     flex-direction: column;
@@ -102,7 +102,7 @@ a {
 
     padding-bottom: 60px;
 
-    --swiper-theme-color: #fff;
+    --swiper-theme-color: white;
     --swiper-navigation-size: 36px;
 }
 
@@ -131,11 +131,11 @@ a {
     font-size: 80px;
     font-weight: 900;
     letter-spacing: -3px;
-    color: #fff;
+    color: white;
 }
 
 .games-slider .swiper-button-prev, .games-slider .swiper-button-next {
-    color: #fff;
+    color: white;
     top: calc(50% - 30px);
 
     transition: opacity 0.3s ease;
@@ -149,7 +149,7 @@ a {
     width: 8px;
     height: 8px;
 
-    background-color: #fff;
+    background-color: white;
     opacity: 0.3;
 }
 
@@ -167,8 +167,8 @@ a {
     min-height: 100vh;
     min-height: 100dvh;
 
-    background-color: #fff;
-    color: #000;
+    background-color: white;
+    color: black;
 
     display: flex;
     flex-direction: column;
@@ -190,7 +190,7 @@ a {
     max-width: 1300px;
     padding-bottom: 60px;
 
-    --swiper-theme-color: #000;
+    --swiper-theme-color: black;
     --swiper-navigation-size: 36px;
 }
 
@@ -219,7 +219,7 @@ a {
     font-size: 80px;
     font-weight: 900;
     letter-spacing: -3px;
-    color: #000;
+    color: black;
 }
 
 .music-card img {
@@ -236,7 +236,7 @@ a {
 }
 
 .musics-slider .swiper-button-prev, .musics-slider .swiper-button-next {
-    color: #000;
+    color: black;
     top: calc(50% - 30px);
 
     transition: opacity 0.3s ease;
@@ -250,7 +250,7 @@ a {
     width: 8px;
     height: 8px;
 
-    background-color: #000;
+    background-color: black;
     opacity: 0.3;
 }
 
@@ -259,8 +259,8 @@ a {
 }
 
 #contact {
-    background-color: #000;
-    color: #fff;
+    background-color: black;
+    color: white;
 
     display: flex;
     flex-direction: column;
@@ -285,7 +285,7 @@ a {
 }
 
 .contact-links a {
-    color: #fff;
+    color: white;
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 0.5px;
@@ -497,7 +497,7 @@ a {
     .musics-slider .swiper-button-next {
         right: 0;
     }
-    
+
     #contact {
         padding: 60px 15px;
     }
