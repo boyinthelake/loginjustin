@@ -11,7 +11,7 @@ html {
 body {
     background-color: #000;
     color: #fff;
-    font-family: 'Do Hyeon', sans-serif;
+    font-family: 'Chiron Hei HK', 'Malgun Gothic', sans-serif;
 }
 
 a {
@@ -36,6 +36,44 @@ a {
     pointer-events: none;
 }
 
+#about {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: white;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 120px 8%;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.about-content h2 {
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin-bottom: 50px;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-text p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    word-break: keep-all;
+}
+
 .main-video {
     width: 100%;
     height: 100%;
@@ -57,7 +95,7 @@ a {
 }
 
 .header {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -67,13 +105,15 @@ a {
     align-items: center;
 
     padding: 0 3vw;
-    z-index: 10;
+    z-index: 100;
 
     background: linear-gradient(
         to bottom,
         rgba(0, 0, 0, 0.5),
         transparent
     );
+
+    transition: background-color 0.3s ease;
 }
 
 .header-logo {
@@ -82,12 +122,17 @@ a {
     left: 50%;
     transform: translate(-50%, -50%);
 
-    font-family: 'Do Hyeon', sans-serif;
+    font-family: inherit;
     font-size: 38px;
-    font-weight: 400;
-    letter-spacing: -1px;
-    color: #fff;
+    font-weight: 900;
+    letter-spacing: -2px;
+    color: inherit;
     white-space: nowrap;
+}
+
+.header.scrolled {
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
 }
 
 #nav-menu {
@@ -95,9 +140,9 @@ a {
     align-items: center;
     gap: 12px;
 
-    font-size: 18px;
-    font-weight: 400;
-    letter-spacing: 0.5px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
 }
 
 #nav-menu a {
@@ -150,5 +195,19 @@ a {
 
     .menu-btn[aria-expanded="false"] + #nav-menu {
         display: none;
+    }
+
+        #about {
+        padding: 100px 24px;
+    }
+
+    .about-content h2 {
+        font-size: 48px;
+        margin-bottom: 30px;
+    }
+
+    .about-text p {
+        font-size: 18px;
+        line-height: 1.7;
     }
 }
