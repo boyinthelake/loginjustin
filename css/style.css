@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Do Hyeon', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#home {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.main-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: min(76vw, 65vh, 640px);
+
+    pointer-events: none;
+    user-select: none;
+    z-index: 2;
+}
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 88px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 3vw;
+    z-index: 10;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.5),
+        transparent
+    );
+}
+
+.header-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-family: 'Do Hyeon', sans-serif;
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: #fff;
+    white-space: nowrap;
+}
+
+#nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+#nav-menu a {
+    padding: 14px 0;
+}
+
+#nav-menu a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    padding: 14px;
+}
+
+@media (max-width: 900px) {
+
+    .header {
+        height: 72px;
+    }
+
+    .header-logo {
+        font-size: 28px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    #nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        justify-content: center;
+        background-color: rgba(0, 0, 0, 0.9);
+
+        gap: 6px;
+        font-size: 14px;
+    }
+
+    .menu-btn[aria-expanded="false"] + #nav-menu {
+        display: none;
+    }
+}
